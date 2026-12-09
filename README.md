@@ -194,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0595-big-countries](https://github.com/Shubham1392003/LeetCode/tree/master/0595-big-countries) |
 | [0619-biggest-single-number](https://github.com/Shubham1392003/LeetCode/tree/master/0619-biggest-single-number) |
 | [1729-find-followers-count](https://github.com/Shubham1392003/LeetCode/tree/master/1729-find-followers-count) |
+| [1757-recyclable-and-low-fat-products](https://github.com/Shubham1392003/LeetCode/tree/master/1757-recyclable-and-low-fat-products) |
 ## Math
 |  |
 | ------- |
